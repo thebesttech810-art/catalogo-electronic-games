@@ -1,18 +1,18 @@
 [
   {
-    "code": "213587.EG",
-    "name": "ESTUCHES DE CONTROL DE PS5 GTA 6",
+    "code": "CONTROL-FREE.CNCF",
+    "name": "CONTROL FREE PARA PS4 /SWITCH/ XBOX COVERTORES POR UNIDAD",
     "cat": "accesorios",
     "cat_label": "Accesorios",
-    "price": 12.9,
-    "price_efectivo": 12.9,
-    "price_tarjeta": 12.9,
+    "price": 2.5,
+    "price_efectivo": 2.5,
+    "price_tarjeta": 2.5,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 2,
-      "condado": 8,
-      "valle": 2
+      "scala": 169,
+      "condado": 247,
+      "valle": 156
     },
     "photos": [],
     "desc": "",
@@ -40,6 +40,48 @@
     "vendido": true
   },
   {
+    "code": "711719039594.EG",
+    "name": "PALANCA PS4 GENERICA DE COLORES VARIADOS",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 27.9,
+    "price_efectivo": 27.9,
+    "price_tarjeta": 27.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 2,
+      "valle": 2
+    },
+    "photos": [
+      "fotos/711719039594.EG/1.jpg"
+    ],
+    "desc": "",
+    "top": true,
+    "vendido": true
+  },
+  {
+    "code": "345672755.CDCF",
+    "name": "CARPETA DE TARJETAS POKEMON DIFERENTES DISEÑOS 18 BOLSILLOS DE 900 TARJETAS PARA COLECCIONISTA - 37396-C",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 34.89,
+    "price_efectivo": 34.89,
+    "price_tarjeta": 34.89,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 5,
+      "condado": 3,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": true,
+    "vendido": true
+  },
+  {
     "code": "ESTU-PS5.EG",
     "name": "ESTUCHES PARA PALANCA PS5 MODELOS VARIADOS-C",
     "cat": "accesorios",
@@ -60,23 +102,41 @@
     "vendido": true
   },
   {
-    "code": "711719039594.EG",
-    "name": "PALANCA PS4 GENERICA DE COLORES VARIADOS",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 27.9,
-    "price_efectivo": 27.9,
-    "price_tarjeta": 27.9,
+    "code": "87094321.EG",
+    "name": "CARGADOR DE IPHONE TIPO C - LIGHTNING 20W - 25W 14 PRO GENERICO",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 14.9,
+    "price_efectivo": 14.9,
+    "price_tarjeta": 14.9,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 2,
-      "condado": 2,
-      "valle": 2
+      "scala": 0,
+      "condado": 0,
+      "valle": 4
     },
-    "photos": [
-      "fotos/711719039594.EG/1.jpg"
-    ],
+    "photos": [],
+    "desc": "",
+    "top": true,
+    "vendido": true
+  },
+  {
+    "code": "CALI-01.CNCF",
+    "name": "SET DE CALIGRAFIA HARRY POTER  CON SELLO DE LACRE Y ACCESORIOS + 18 PLUMILLAS +KIT DE CERA",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 32.9,
+    "price_efectivo": 32.9,
+    "price_tarjeta": 34.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [],
     "desc": "",
     "top": true,
     "vendido": true
@@ -120,47 +180,7 @@
       "fotos/5485265655.EG/1.jpg"
     ],
     "desc": "",
-    "top": true,
-    "vendido": true
-  },
-  {
-    "code": "87094321.EG",
-    "name": "CARGADOR DE IPHONE TIPO C - LIGHTNING 20W - 25W 14 PRO GENERICO",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 14.9,
-    "price_efectivo": 14.9,
-    "price_tarjeta": 14.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 0,
-      "valle": 4
-    },
-    "photos": [],
-    "desc": "",
-    "top": true,
-    "vendido": true
-  },
-  {
-    "code": "10-10362-101.CNCF",
-    "name": "Pokemon TCG: 2025 World Championships Deck Master Case 48ct",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 34.89,
-    "price_efectivo": 34.89,
-    "price_tarjeta": 34.89,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 4,
-      "condado": 3,
-      "valle": 2
-    },
-    "photos": [],
-    "desc": "",
-    "top": true,
+    "top": false,
     "vendido": true
   },
   {
@@ -184,18 +204,58 @@
     "vendido": true
   },
   {
-    "code": "987456.EG",
-    "name": "KONTROL FREEK EN BLISTER VARIOS DISEÑOS PS4/PS5",
+    "code": "12542325.CDCF",
+    "name": "FUNDAS DE PAPEL POKEMON - PIKACHU  PEQUEÑAS",
     "cat": "accesorios",
     "cat_label": "Accesorios",
-    "price": 12.9,
-    "price_efectivo": 12.9,
-    "price_tarjeta": 12.9,
+    "price": 1.0,
+    "price_efectivo": 1.0,
+    "price_tarjeta": 1.0,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 1,
-      "condado": 1,
+      "scala": 8,
+      "condado": 4,
+      "valle": 14
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "10-10362-101.CNCF",
+    "name": "Pokemon TCG: 2025 World Championships Deck Master Case 48ct",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 34.89,
+    "price_efectivo": 34.89,
+    "price_tarjeta": 34.89,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 4,
+      "condado": 3,
+      "valle": 2
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "67800908.CDCF",
+    "name": "AGENDA HARRY POTTER CAJA NEGRA PORTADA DE CARA DE CALABAZA",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 34.9,
+    "price_efectivo": 34.9,
+    "price_tarjeta": 34.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 0,
       "valle": 1
     },
     "photos": [],
@@ -224,19 +284,59 @@
     "vendido": true
   },
   {
-    "code": "409876009.CGSF",
-    "name": "LLAVERO DE VARIOS PERSONAJES",
+    "code": "TAZAPRIMIUN1.CNCF",
+    "name": "TAZA HARRY POTTER NEGRA TAPA AMARILLA DOMO 3D EDICION COLECCIONISTA",
     "cat": "accesorios",
     "cat_label": "Accesorios",
-    "price": 3.9,
-    "price_efectivo": 3.9,
-    "price_tarjeta": 3.9,
+    "price": 29.9,
+    "price_efectivo": 29.9,
+    "price_tarjeta": 29.9,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 12,
-      "condado": 12,
-      "valle": 0
+      "scala": 0,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "9342156.CGSF",
+    "name": "JUEGO PS5 GRAND THEFT AUTO VI (GTA 6)",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 9,
+      "condado": 7,
+      "valle": 7
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "3394808.CDCF",
+    "name": "BOLA DE CRISTAL CON LUCES POKEMON",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 21.9,
+    "price_efectivo": 21.9,
+    "price_tarjeta": 22.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 4,
+      "condado": 5,
+      "valle": 5
     },
     "photos": [],
     "desc": "",
@@ -266,19 +366,19 @@
     "vendido": true
   },
   {
-    "code": "2100989.CGSF",
-    "name": "LLAVERO DE ESCUDO DE SUPERHEROES VARIOS MODELOS",
+    "code": "1790998.CDCF",
+    "name": "ESFEROS DE HARRY POTTER",
     "cat": "accesorios",
     "cat_label": "Accesorios",
-    "price": 2.9,
-    "price_efectivo": 2.9,
-    "price_tarjeta": 2.9,
+    "price": 5.9,
+    "price_efectivo": 5.9,
+    "price_tarjeta": 5.9,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 6,
-      "condado": 4,
-      "valle": 0
+      "scala": 8,
+      "condado": 2,
+      "valle": 11
     },
     "photos": [],
     "desc": "",
@@ -286,19 +386,19 @@
     "vendido": true
   },
   {
-    "code": "1795906.EG",
-    "name": "BASE MULTIFUNCIONAL VENTILADOR PS5 804",
+    "code": "215545.CDCF",
+    "name": "AGENDA HARRY POTTER CON CONTRASEÑA",
     "cat": "accesorios",
     "cat_label": "Accesorios",
-    "price": 42.89,
-    "price_efectivo": 42.89,
-    "price_tarjeta": 42.89,
+    "price": 29.9,
+    "price_efectivo": 29.9,
+    "price_tarjeta": 29.9,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 2,
-      "condado": 1,
-      "valle": 1
+      "scala": 1,
+      "condado": 4,
+      "valle": 4
     },
     "photos": [],
     "desc": "",
@@ -346,43 +446,23 @@
     "vendido": true
   },
   {
-    "code": "R36S.CDCF",
-    "name": "CONSOLA DE JUEGO PORTATIL R36S 128GB",
-    "cat": "consolas",
-    "cat_label": "Consolas",
-    "price": 94.9,
-    "price_efectivo": 94.9,
-    "price_tarjeta": 99.89,
+    "code": "45496885861.CGSF",
+    "name": "PRO CONTROL NINTENDO SWITCH 2",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 149.9,
+    "price_efectivo": 149.9,
+    "price_tarjeta": 159.9,
     "digital": false,
     "nuevo": false,
     "stock": {
       "scala": 1,
-      "condado": 0,
-      "valle": 1
+      "condado": 1,
+      "valle": 0
     },
     "photos": [
-      "fotos/R36S.CDCF/1.jpg"
+      "fotos/45496885861.CGSF/1.jpg"
     ],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "39764270.CGSF",
-    "name": "CONSOLA PS5 DIGITAL EDICION WOLVERINE",
-    "cat": "consolas",
-    "cat_label": "Consolas",
-    "price": 1259.0,
-    "price_efectivo": 1259.0,
-    "price_tarjeta": 1329.0,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 0,
-      "valle": 1
-    },
-    "photos": [],
     "desc": "",
     "top": false,
     "vendido": true
@@ -410,19 +490,39 @@
     "vendido": true
   },
   {
-    "code": "7665896.CGSF",
-    "name": "JUEGO NINTENDO SWITCH FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 79.9,
-    "price_efectivo": 79.9,
-    "price_tarjeta": 84.9,
+    "code": "21072026.CDCG",
+    "name": "FUNDAS DE PAPEL MARIO -HONGO -ESTRELLA PEQUEÑAS",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 1.0,
+    "price_efectivo": 1.0,
+    "price_tarjeta": 1.0,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 2,
-      "condado": 3,
+      "scala": 4,
+      "condado": 5,
       "valle": 4
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "3007897.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 ZELDA OCARINA OF TIME",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 114.9,
+    "price_efectivo": 114.9,
+    "price_tarjeta": 119.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 3,
+      "condado": 3,
+      "valle": 6
     },
     "photos": [],
     "desc": "",
@@ -470,65 +570,21 @@
     "vendido": true
   },
   {
-    "code": "3080970.CDCF",
-    "name": "CONSOLA MINI GAME PLAYER VIDEOJUEGOS K10 500 JUEGOS",
-    "cat": "consolas",
-    "cat_label": "Consolas",
-    "price": 26.9,
-    "price_efectivo": 26.9,
-    "price_tarjeta": 28.9,
+    "code": "PLUMA8562.CNCF",
+    "name": "KIT DE PLUMA HARRY POTTER + TINTA + 5 PUNTAS + SELLO",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 24.9,
+    "price_efectivo": 24.9,
+    "price_tarjeta": 24.9,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 1,
-      "condado": 2,
-      "valle": 2
-    },
-    "photos": [
-      "fotos/3080970.CDCF/1.jpg"
-    ],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "3450989.CGSF",
-    "name": "JUEGO PS4 FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 94.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 2,
-      "valle": 3
+      "scala": 4,
+      "condado": 1,
+      "valle": 1
     },
     "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "543136.CDCF",
-    "name": "CONSOLA R36 PRO 128gb",
-    "cat": "consolas",
-    "cat_label": "Consolas",
-    "price": 97.9,
-    "price_efectivo": 97.9,
-    "price_tarjeta": 103.89,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 2
-    },
-    "photos": [
-      "fotos/543136.CDCF/1.jpg"
-    ],
     "desc": "",
     "top": false,
     "vendido": true
@@ -574,55 +630,13 @@
     "vendido": true
   },
   {
-    "code": "NPK121.CNCF",
-    "name": "PELUCHE DITTO",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 17.91,
-    "price_efectivo": 17.91,
-    "price_tarjeta": 17.91,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 2,
-      "condado": 1,
-      "valle": 1
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "6531234.CGSF",
-    "name": "JUEGO NINTENDO SWITCH POKEMON ZA",
+    "code": "45496592998.CGSF",
+    "name": "JUEGO NINTENDO SWITCH SUPER SMASH BROSS ULTIMATE-C",
     "cat": "juegos",
     "cat_label": "Juegos",
     "price": 72.9,
     "price_efectivo": 72.9,
-    "price_tarjeta": 77.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 2,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/6531234.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "456321.CDCF",
-    "name": "GAMEPAD D11 CAJA ROJA CON BLANCO",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 34.9,
-    "price_efectivo": 34.9,
-    "price_tarjeta": 36.9,
+    "price_tarjeta": 76.9,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -630,7 +644,9 @@
       "condado": 1,
       "valle": 1
     },
-    "photos": [],
+    "photos": [
+      "fotos/45496592998.CGSF/1.jpg"
+    ],
     "desc": "",
     "top": false,
     "vendido": true
@@ -649,46 +665,6 @@
       "scala": 1,
       "condado": 1,
       "valle": 1
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "PMP086.CNCF",
-    "name": "LLAVERO UMBREON",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 12.9,
-    "price_efectivo": 12.9,
-    "price_tarjeta": 12.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 2,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "20987609.CG",
-    "name": "CHIP TIGO",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 3.99,
-    "price_efectivo": 3.99,
-    "price_tarjeta": 3.99,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 0,
-      "valle": 3
     },
     "photos": [],
     "desc": "",
@@ -716,73 +692,13 @@
     "vendido": true
   },
   {
-    "code": "JG-1384-Q.CGCF",
-    "name": "FIGURA DE COLECCIÓN JUJUTSU KAISEN CON BASE NEGRA PEQUEÑOS",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 5.9,
-    "price_efectivo": 5.9,
-    "price_tarjeta": 5.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 2,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "0956926.EG",
-    "name": "CARGADOR DE IPHONE 15 PRO MAX 35W TIO C /C 2",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 17.91,
-    "price_efectivo": 17.91,
-    "price_tarjeta": 17.91,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 0,
-      "valle": 2
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "950002.CGSF",
-    "name": "PALANCA PS5 DUALSENSE WOLVERINE EDICION",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 159.9,
-    "price_efectivo": 159.9,
-    "price_tarjeta": 164.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "45496592998.CGSF",
-    "name": "JUEGO NINTENDO SWITCH SUPER SMASH BROSS ULTIMATE-C",
+    "code": "45496590475.CGSF",
+    "name": "JUEGO NINTENDO SWITCH MARIO KART DELUXE 8",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 72.9,
-    "price_efectivo": 72.9,
-    "price_tarjeta": 76.9,
+    "price": 69.9,
+    "price_efectivo": 69.9,
+    "price_tarjeta": 74.9,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -791,7 +707,7 @@
       "valle": 1
     },
     "photos": [
-      "fotos/45496592998.CGSF/1.jpg"
+      "fotos/45496590475.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false,
@@ -842,13 +758,13 @@
     "vendido": true
   },
   {
-    "code": "231443.CGSF",
-    "name": "JUEGO NINTENDO SWITCH SUPER MARIO GALAXY 1 + 2",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 82.9,
-    "price_efectivo": 82.9,
-    "price_tarjeta": 87.89,
+    "code": "550504.EG",
+    "name": "PRO CONTROLLER NINTENDO SWITCH GENERICO VARIOS DISENOS",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 55.9,
+    "price_efectivo": 55.9,
+    "price_tarjeta": 55.9,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -857,7 +773,111 @@
       "valle": 1
     },
     "photos": [
-      "fotos/231443.CGSF/1.jpg"
+      "fotos/550504.EG/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "711719554141.EG",
+    "name": "PALANCA PS5 CAMUFLADA-C",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "711719546573.EG",
+    "name": "PALANCA PS5 NEGRA ORIGINAL-C",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [
+      "fotos/711719546573.EG/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "1742103.CGSF",
+    "name": "PRO CONTROL + BASE NINTENDO SWITCH 2 EDICION ZELDA 40 ANIVERSARIO",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 229.9,
+    "price_efectivo": 229.9,
+    "price_tarjeta": 239.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "5841258.CGCF",
+    "name": "CONSOLA PS5 SLIM DISCO NORMAL",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 1264.9,
+    "price_efectivo": 1264.9,
+    "price_tarjeta": 1339.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "711719530541.CGSF",
+    "name": "JUEGO PS4 GOD OF WAR REMASTERED",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 40.91,
+    "price_efectivo": 40.91,
+    "price_tarjeta": 42.89,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [
+      "fotos/711719530541.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false,
@@ -904,13 +924,13 @@
     "vendido": true
   },
   {
-    "code": "45496885892.CGSF",
-    "name": "JOY CON NINTENDO SWITCH 2 BLUE RED",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 129.9,
-    "price_efectivo": 129.9,
-    "price_tarjeta": 137.9,
+    "code": "25845224.CGSF",
+    "name": "CONSOLA PS5 SLIM DIGITAL EDICION FORTNITE",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 1099.89,
+    "price_efectivo": 1099.89,
+    "price_tarjeta": 1165.9,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -918,23 +938,21 @@
       "condado": 1,
       "valle": 0
     },
-    "photos": [
-      "fotos/45496885892.CGSF/1.jpg"
-    ],
+    "photos": [],
     "desc": "",
     "top": false,
     "vendido": true
   },
   {
-    "code": "209870765.CGSF",
-    "name": "PALANCA POWER A XBOX AZUL CON CABLE",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 69.9,
-    "price_efectivo": 69.9,
-    "price_tarjeta": 74.9,
+    "code": "0876423124.CGSF",
+    "name": "CONSOLA NINTENDO SWITCH 2 DE ZELDA OCARINA",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 1149.0,
+    "price_efectivo": 1149.0,
+    "price_tarjeta": 1229.0,
     "digital": false,
-    "nuevo": false,
+    "nuevo": true,
     "stock": {
       "scala": 1,
       "condado": 0,
@@ -968,75 +986,122 @@
     "vendido": true
   },
   {
-    "code": "1080976.CGSF",
-    "name": "JUEGO PS5 FC 27",
+    "code": "257245135.CGSF",
+    "name": "JUEGO NINTENDO SWITCH METROID PRIME 4 BEYOND",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 94.9,
+    "price": 69.9,
+    "price_efectivo": 69.9,
+    "price_tarjeta": 73.9,
     "digital": false,
     "nuevo": false,
     "stock": {
       "scala": 0,
-      "condado": 0,
-      "valle": 1
+      "condado": 1,
+      "valle": 0
     },
-    "photos": [],
+    "photos": [
+      "fotos/257245135.CGSF/1.jpg"
+    ],
     "desc": "",
     "top": false,
     "vendido": true
   },
   {
-    "code": "191068.CGSF",
-    "name": "JUEGO PS5 MARVEL'S WOLVERINE",
+    "code": "86090.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 METROID PRIME 4 BEYOND",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 95.9,
+    "price": 99.9,
+    "price_efectivo": 99.9,
+    "price_tarjeta": 106.9,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 1,
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/86090.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "47875884007.CGSF",
+    "name": "JUEGO NINTENDO SWITCH CTR CRASH TEAM RACING NITRO FUELED",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 51.9,
+    "price_efectivo": 51.9,
+    "price_tarjeta": 55.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/47875884007.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "077878.CGSF",
+    "name": "JUEGO NINTENDO SWITCH  LITTLE NIGHTMARES 3",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 59.9,
+    "price_efectivo": 59.9,
+    "price_tarjeta": 64.89,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/077878.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "340998774.CDCF",
+    "name": "CONSOLA SUP",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 24.9,
+    "price_efectivo": 24.9,
+    "price_tarjeta": 24.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
       "condado": 3,
       "valle": 1
     },
     "photos": [
-      "fotos/191068.CGSF/1.jpg"
+      "fotos/340998774.CDCF/1.jpg"
     ],
     "desc": "",
     "top": false
   },
   {
-    "code": "409890.CDCF",
-    "name": "PALANCA P48 PS3-PS4-WINDOWS GAMINJA",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 29.9,
-    "price_efectivo": 29.9,
-    "price_tarjeta": 31.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 2,
-      "condado": 2,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/409890.CDCF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "550504.EG",
-    "name": "PRO CONTROLLER NINTENDO SWITCH GENERICO VARIOS DISENOS",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 55.9,
-    "price_efectivo": 55.9,
-    "price_tarjeta": 55.9,
+    "code": "810136672695.CGSF",
+    "name": "JUEGO PS5 MINECRAFT",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 62.91,
+    "price_efectivo": 62.91,
+    "price_tarjeta": 64.89,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -1045,8 +1110,48 @@
       "valle": 1
     },
     "photos": [
-      "fotos/550504.EG/1.jpg"
+      "fotos/810136672695.CGSF/1.jpg"
     ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "711719546580.EG",
+    "name": "PALANCA PS5 ROJA ORIGINAL-C",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [
+      "fotos/711719546580.EG/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "711719541080.EG",
+    "name": "PALANCA PS5 BLANCO ORIGINAL-C",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [],
     "desc": "",
     "top": false
   },
@@ -1072,63 +1177,23 @@
     "top": false
   },
   {
-    "code": "810060.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 POKEMON POKOPIA",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 104.9,
-    "price_efectivo": 104.9,
-    "price_tarjeta": 111.89,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 1
-    },
-    "photos": [
-      "fotos/810060.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "870987674.CGSF",
-    "name": "JUEGO NINTENDO SWITCH TOMODACHI LIFE",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 84.9,
-    "price_efectivo": 84.9,
-    "price_tarjeta": 89.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 1
-    },
-    "photos": [
-      "fotos/870987674.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "354311309.CGSF",
-    "name": "CONSOLA XBOX SERIES S 512GB",
+    "code": "711719588269.CGSF",
+    "name": "CONSOLA SONY PLAYSTATION PORTAL REMOTE PLAYER FOR PS5 COLOR NEGRO Y BLANCO",
     "cat": "consolas",
     "cat_label": "Consolas",
-    "price": 699.9,
-    "price_efectivo": 699.9,
-    "price_tarjeta": 749.9,
+    "price": 379.01,
+    "price_efectivo": 379.01,
+    "price_tarjeta": 399.0,
     "digital": false,
     "nuevo": false,
     "stock": {
       "scala": 1,
-      "condado": 1,
-      "valle": 0
+      "condado": 0,
+      "valle": 1
     },
-    "photos": [],
+    "photos": [
+      "fotos/711719588269.CGSF/1.jpg"
+    ],
     "desc": "",
     "top": false
   },
@@ -1215,25 +1280,6 @@
     "top": false
   },
   {
-    "code": "908987870.CGSF",
-    "name": "PRO CONTROL NINTENDO SWITCH 1 SONIC REALMZ PDP",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 79.9,
-    "price_efectivo": 79.9,
-    "price_tarjeta": 84.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
     "code": "210809.CGSF",
     "name": "PALANCA SCUF OMEGA PS5",
     "cat": "palancas",
@@ -1274,19 +1320,95 @@
     "top": false
   },
   {
-    "code": "4445798.CGSF",
-    "name": "PALANCA NINTENDO SWITCH 2 POWERA WIRELESS BLANCA NSGP0608-01",
+    "code": "7447427.CGSF",
+    "name": "PRO CONTROL NINTENDO SWITCH 2 POWER A ADVANTAGE INALAMBRICO MARIO & YOSHI NSGP0569-01",
     "cat": "palancas",
     "cat_label": "Palancas",
-    "price": 84.9,
-    "price_efectivo": 84.9,
-    "price_tarjeta": 89.9,
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
     "digital": false,
     "nuevo": true,
     "stock": {
       "scala": 1,
       "condado": 1,
       "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "7607244.CGSF",
+    "name": "PRO CONTROL NINTENDO SWITCH 2 POWER A ADVANTAGE CON CABLE MARIO TIME NSGP0527-01",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 72.9,
+    "price_efectivo": 72.9,
+    "price_tarjeta": 74.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "8294885.CGSF",
+    "name": "CONTROL POWERA ENHANCED WIRELESS NINTENDO SWITCH/SWITCH 2 FORTNITE CARA AMARILLA",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 59.9,
+    "price_efectivo": 59.9,
+    "price_tarjeta": 64.89,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "2732975.CGSF",
+    "name": "PRO CONTROL NINTENDO SWITCH 2 POWER A ADVANTAGE CON CABLE MUSHROOM KINGDOM NSGP0526-01",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 72.9,
+    "price_efectivo": 72.9,
+    "price_tarjeta": 74.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "889842654738.EG",
+    "name": "PALANCA XBOX ONE SHOCK BLUE 4TA GENERACION",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
     },
     "photos": [],
     "desc": "",
@@ -1314,6 +1436,27 @@
     "top": false
   },
   {
+    "code": "883929803606.CGSF",
+    "name": "JUEGO PS4 PORTKEY GAMES HOGWARTS LEGACY",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 64.89,
+    "price_efectivo": 64.89,
+    "price_tarjeta": 69.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/883929803606.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
     "code": "905736.CGSF",
     "name": "JUEGO NINTENDO SWITCH 2 ZELDA TEARS OF THE KINGDOM",
     "cat": "juegos",
@@ -1335,13 +1478,13 @@
     "top": false
   },
   {
-    "code": "5457534.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 POKEMON ZA",
+    "code": "4902370553284.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2  MARIO KART WORLD",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 84.9,
-    "price_efectivo": 84.9,
-    "price_tarjeta": 89.9,
+    "price": 109.91,
+    "price_efectivo": 109.91,
+    "price_tarjeta": 116.9,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -1349,8 +1492,27 @@
       "condado": 1,
       "valle": 0
     },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "073109.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 HYRULE WARRIORS AGE OF IMPRIONMENT",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 94.9,
+    "price_efectivo": 94.9,
+    "price_tarjeta": 99.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
+    },
     "photos": [
-      "fotos/5457534.CGSF/1.jpg"
+      "fotos/073109.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
@@ -1373,6 +1535,65 @@
     "photos": [
       "fotos/20266439.CGSF/1.jpg"
     ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "3309089.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 STARFOX",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 107.9,
+    "price_efectivo": 107.9,
+    "price_tarjeta": 114.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/3309089.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "690660.CGSF",
+    "name": "JUEGO NINTENDO SWITCH RHYTHM HEAVEN GROOVE",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 82.9,
+    "price_efectivo": 82.9,
+    "price_tarjeta": 82.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "9942640.CGSF",
+    "name": "JUEGO XBOX SERIES X GRAND THEFT AUTO VI (GTA 6)",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
     "desc": "",
     "top": false
   },
@@ -1432,6 +1653,46 @@
       "scala": 0,
       "condado": 0,
       "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "CON-XBXX.CGSF",
+    "name": "CONSOLA XBOX SERIES X 1TB",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 1329.89,
+    "price_efectivo": 1329.89,
+    "price_tarjeta": 1414.89,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/CON-XBXX.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "32123.CNCF",
+    "name": "CONSOLA SONY PLAYSTATION PORTAL REMOTE PLAYER FOR PS5 COLOR BLANCA Y NEGRA",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 339.91,
+    "price_efectivo": 339.91,
+    "price_tarjeta": 379.01,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
     },
     "photos": [],
     "desc": "",
@@ -1520,6 +1781,44 @@
     "top": false
   },
   {
+    "code": "6542109.CGSF",
+    "name": "CONSOLA NINTENDO SWITCH OLED MEDIO USO TODOS LOS ACCESORIOS + ESTUCHE",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 299.9,
+    "price_efectivo": 299.9,
+    "price_tarjeta": 319.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "5240080.CGSF",
+    "name": "CONSOLA PS4 FAT 500GB MEDIO USO + 1 PALANCA PS4 + CABLE DE PODER +HDMI COLOR MODERN WARFARE CON HACK",
+    "cat": "consolas",
+    "cat_label": "Consolas",
+    "price": 349.9,
+    "price_efectivo": 349.9,
+    "price_tarjeta": 370.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 0,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
     "code": "611888267012",
     "name": "PALANCA HYDRA COMPATIBLE CON XBOX 360 CLASICO",
     "cat": "palancas",
@@ -1583,22 +1882,22 @@
     "top": false
   },
   {
-    "code": "NSX-005U.CGSF",
-    "name": "PALANCA NINTENDO SWITCH 2 HORIPAD TURBO NEGRO",
+    "code": "45496885892.CGSF",
+    "name": "JOY CON NINTENDO SWITCH 2 BLUE RED",
     "cat": "palancas",
     "cat_label": "Palancas",
-    "price": 77.9,
-    "price_efectivo": 77.9,
-    "price_tarjeta": 82.9,
+    "price": 129.9,
+    "price_efectivo": 129.9,
+    "price_tarjeta": 137.9,
     "digital": false,
     "nuevo": false,
     "stock": {
       "scala": 0,
-      "condado": 0,
-      "valle": 1
+      "condado": 1,
+      "valle": 0
     },
     "photos": [
-      "fotos/NSX-005U.CGSF/1.jpg"
+      "fotos/45496885892.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
@@ -1644,41 +1943,22 @@
     "top": false
   },
   {
-    "code": "97098708.CGSF",
-    "name": "PALANCA PS5 MEDIO USO",
+    "code": "711719546979.EG",
+    "name": "PALANCA PS5 LILA-C",
     "cat": "palancas",
     "cat_label": "Palancas",
-    "price": 75.9,
-    "price_efectivo": 75.9,
-    "price_tarjeta": 80.9,
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 0,
+      "scala": 1,
       "condado": 0,
-      "valle": 1
-    },
-    "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "458753.CGSF",
-    "name": "PALANCA NINTENDO SWITCH MARIO BROSS POWER AA COLOR ROJA",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 44.9,
-    "price_efectivo": 44.9,
-    "price_tarjeta": 49.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
       "valle": 0
     },
     "photos": [
-      "fotos/458753.CGSF/1.jpg"
+      "fotos/711719546979.EG/1.jpg"
     ],
     "desc": "",
     "top": false
@@ -1722,13 +2002,146 @@
     "top": false
   },
   {
-    "code": "56353624.CGSF",
-    "name": "PALANCA POWER A XBOX CON CABLE RAPTOR CHROMA",
+    "code": "8017341.CGSF",
+    "name": "CONTROL NINTENDO SWITCH POWER A WIRELESS PIKACHU ECSTATIC PILAS AA",
     "cat": "palancas",
     "cat_label": "Palancas",
-    "price": 54.9,
-    "price_efectivo": 54.9,
+    "price": 79.9,
+    "price_efectivo": 79.9,
+    "price_tarjeta": 84.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "6202990.CGSF",
+    "name": "PRO CONTROL NINTENDO SWITCH POWER A ENHANCED CON CABLE BOB-OMB BLAST NSGP0085-01",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 59.9,
+    "price_efectivo": 59.9,
+    "price_tarjeta": 64.89,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "2210262.CGSF",
+    "name": "DOCK NINTENDO SWITCH ORIGINAL MEDIO USO",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 59.9,
+    "price_efectivo": 59.9,
     "price_tarjeta": 59.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 0,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "2210263.CGSF",
+    "name": "CARGADOR NINTENDO SWITCH ORIGINAL MEDIO USO",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 24.9,
+    "price_efectivo": 24.9,
+    "price_tarjeta": 24.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 0,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "9080760.CGSF",
+    "name": "PRO CONTROL NINTENDO SWITCH GFO MEDIO USO",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 29.9,
+    "price_efectivo": 29.9,
+    "price_tarjeta": 29.9,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 0,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "889842611588.EG",
+    "name": "PALANCA XBOX ONE CARBON BLACK 4TA GENERACION",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "889842707106.EG",
+    "name": "PALANCA XBOX ONE PULSE RED 4TA GENERACION",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
+    "digital": false,
+    "nuevo": true,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "889842611557.EG",
+    "name": "PALANCA XBOX ONE ROBOT WHITE 4TA GENERACION",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
     "digital": false,
     "nuevo": true,
     "stock": {
@@ -2140,6 +2553,109 @@
     "top": false
   },
   {
+    "code": "268451656482.CGSF",
+    "name": "JUEGO PS4 CALL OF DUTY INFINITE WARFARE MEDIO USO",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 22.9,
+    "price_efectivo": 22.9,
+    "price_tarjeta": 22.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "263553362.CGSF",
+    "name": "JUEGO PS5 BLACK MYTH WUKONG",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 84.9,
+    "price_efectivo": 84.9,
+    "price_tarjeta": 89.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/263553362.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "47875101838.CGSF",
+    "name": "JUEGO NINTENDO SWITCH CRASH BANDICOOT 4 ITS ABOUT TIME",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 59.89,
+    "price_efectivo": 59.89,
+    "price_tarjeta": 59.89,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/47875101838.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "3760415190112.CGSF",
+    "name": "JUEGO PS5 METAL SLUG TACTICS",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 69.9,
+    "price_efectivo": 69.9,
+    "price_tarjeta": 74.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/3760415190112.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "710425672927.CGSF",
+    "name": "JUEGO PS5 W2K25",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 85.91,
+    "price_efectivo": 85.91,
+    "price_tarjeta": 89.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/710425672927.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
     "code": "45496598167.CGSF",
     "name": "JUEGO NINTENDO SWITCH SPLATOON 3",
     "cat": "juegos",
@@ -2493,8 +3009,92 @@
     "top": false
   },
   {
-    "code": "21531.CGSF",
-    "name": "JUEGO PS5 GHOST OF YOTEI",
+    "code": "080789.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 KIRBY AIR RIDERS",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 99.9,
+    "price_efectivo": 99.9,
+    "price_tarjeta": 106.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/080789.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "090908.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 HADES 2",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 87.89,
+    "price_efectivo": 87.89,
+    "price_tarjeta": 93.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/090908.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "09097.CGSF",
+    "name": "JUEGO PS4 HOLLOW KNIGHT",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 58.9,
+    "price_efectivo": 58.9,
+    "price_tarjeta": 61.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/09097.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "986012.CGSF",
+    "name": "JUEGO PS5 DRAGONBALL Z KAKAROT",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 54.9,
+    "price_efectivo": 54.9,
+    "price_tarjeta": 59.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/986012.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "097532.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 MORTAL KOMBAT LEGACY KOLLECTION",
     "cat": "juegos",
     "cat_label": "Juegos",
     "price": 94.9,
@@ -2508,19 +3108,40 @@
       "valle": 0
     },
     "photos": [
-      "fotos/21531.CGSF/1.jpg"
+      "fotos/097532.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
   },
   {
-    "code": "44324354.CGSF",
-    "name": "JUEGO PS5 RETURNAL",
+    "code": "54459.CGSF",
+    "name": "JUEGO PS4 SONIC SHADOW GENERATION",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 49.9,
-    "price_efectivo": 49.9,
-    "price_tarjeta": 49.9,
+    "price": 69.9,
+    "price_efectivo": 69.9,
+    "price_tarjeta": 74.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/54459.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
+    "code": "301341.CGSF",
+    "name": "JUEGO NINTENDO SWITCH OVERCOOKED! + OVERCOOKED! 2 ESPECIAL EDITION",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 59.9,
+    "price_efectivo": 59.9,
+    "price_tarjeta": 63.91,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -2529,19 +3150,19 @@
       "valle": 0
     },
     "photos": [
-      "fotos/44324354.CGSF/1.jpg"
+      "fotos/301341.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
   },
   {
-    "code": "045496906153.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 LEYENDA POKEMON.Z.A",
+    "code": "09409095.CGSF",
+    "name": "JUEGO PS5 LOST SOUL ASIDE",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 84.9,
-    "price_efectivo": 84.9,
-    "price_tarjeta": 89.9,
+    "price": 89.9,
+    "price_efectivo": 89.9,
+    "price_tarjeta": 95.9,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -2550,28 +3171,28 @@
       "valle": 0
     },
     "photos": [
-      "fotos/045496906153.CGSF/1.jpg"
+      "fotos/09409095.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
   },
   {
-    "code": "4902370553406.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 KIRBY Y LA TIERRA OLVIDADA",
+    "code": "45496596439.CGSF",
+    "name": "JUEGO NINTENDO ANIMAL CROSSING",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 106.9,
-    "price_efectivo": 106.9,
-    "price_tarjeta": 113.9,
+    "price": 69.9,
+    "price_efectivo": 69.9,
+    "price_tarjeta": 73.9,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 1,
-      "condado": 0,
+      "scala": 0,
+      "condado": 1,
       "valle": 0
     },
     "photos": [
-      "fotos/4902370553406.CGSF/1.jpg"
+      "fotos/45496596439.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
@@ -2722,55 +3343,34 @@
     "top": false
   },
   {
-    "code": "0909890.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 SPLIT FICTION",
+    "code": "088909876.CGSF",
+    "name": "JUEGO PS3 FIFA 13 MEDIO USO",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 79.9,
-    "price_efectivo": 79.9,
-    "price_tarjeta": 84.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/0909890.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "77664423.CGSF",
-    "name": "JUEGO NINTENDO SWITCH METRO DREAD",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 82.9,
-    "price_efectivo": 82.9,
-    "price_tarjeta": 87.89,
+    "price": 14.9,
+    "price_efectivo": 14.9,
+    "price_tarjeta": 14.9,
     "digital": false,
     "nuevo": false,
     "stock": {
       "scala": 0,
-      "condado": 1,
-      "valle": 0
+      "condado": 0,
+      "valle": 1
     },
     "photos": [
-      "fotos/77664423.CGSF/1.jpg"
+      "fotos/088909876.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
   },
   {
-    "code": "09080907.CGSF",
-    "name": "JUEGO PS4 ELITE DANGEROUS MEDIO USO",
+    "code": "5467909.CGSF",
+    "name": "JUEGO PS4  BATTLEFIELD HARDLINE MEDIO USO",
     "cat": "juegos",
     "cat_label": "Juegos",
     "price": 19.89,
     "price_efectivo": 19.89,
-    "price_tarjeta": 21.9,
+    "price_tarjeta": 19.89,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -2779,82 +3379,19 @@
       "valle": 0
     },
     "photos": [
-      "fotos/09080907.CGSF/1.jpg"
+      "fotos/5467909.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
   },
   {
-    "code": "70090.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 W2K26",
+    "code": "03082026.CGSF",
+    "name": "ESTUCHE DE ALMACENAMIENTO PARA PATIENTAS TECH DECH ULTRA CON PISTA MAS ACCESORIOS",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 102.9,
-    "price_efectivo": 102.9,
-    "price_tarjeta": 108.91,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/70090.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "6908790.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 TAMAGOCHI PLAZA",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 72.9,
-    "price_efectivo": 72.9,
-    "price_tarjeta": 77.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/6908790.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "690639.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 YOSHI AND THE MYSTERIOUS BOOK",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 109.91,
-    "price_efectivo": 109.91,
-    "price_tarjeta": 112.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/690639.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "0078006532.CGSF",
-    "name": "JUEGO PS5 RED DEAD REDEMPTION",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 61.9,
-    "price_efectivo": 61.9,
-    "price_tarjeta": 65.89,
+    "price": 19.89,
+    "price_efectivo": 19.89,
+    "price_tarjeta": 19.89,
     "digital": false,
     "nuevo": false,
     "stock": {
@@ -2862,9 +3399,7 @@
       "condado": 1,
       "valle": 0
     },
-    "photos": [
-      "fotos/0078006532.CGSF/1.jpg"
-    ],
+    "photos": [],
     "desc": "",
     "top": false
   },
@@ -2953,135 +3488,15 @@
     "top": false
   },
   {
-    "code": "316861.CGSF",
-    "name": "JUEGO PS5 ASSASSIN'S CREED BLACK FLAG RESYNCED",
+    "code": "9405896.CGSF",
+    "name": "JUEGO PS5 NBA 2K27",
     "cat": "juegos",
     "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 94.9,
+    "price": 59.9,
+    "price_efectivo": 59.9,
+    "price_tarjeta": 64.89,
     "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/316861.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "950001.CGSF",
-    "name": "JUEGO PS5 SILENT HILL TOWNFALL",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 74.9,
-    "price_efectivo": 74.9,
-    "price_tarjeta": 79.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/950001.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "950003.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 FIRE EMBLEM FORTUNES WEAVE",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 114.9,
-    "price_efectivo": 114.9,
-    "price_tarjeta": 119.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/950003.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "2762028.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 97.9,
-    "price_efectivo": 97.9,
-    "price_tarjeta": 103.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "1341423.CGSF",
-    "name": "JUEGO XBOX FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 94.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "8663200.CGSF",
-    "name": "JUEGO PS5 METAL GEAR SOLID MASTER COLLECTION",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 64.89,
-    "price_efectivo": 64.89,
-    "price_tarjeta": 69.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "2095103.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 ELDEN RING TARNISHED EDITION",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 99.9,
-    "price_efectivo": 99.9,
-    "price_tarjeta": 104.9,
-    "digital": false,
-    "nuevo": false,
+    "nuevo": true,
     "stock": {
       "scala": 1,
       "condado": 0,
