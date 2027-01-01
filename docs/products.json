@@ -30,7 +30,7 @@
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 6,
+      "scala": 5,
       "condado": 10,
       "valle": 3
     },
@@ -140,6 +140,28 @@
     "vendido": true
   },
   {
+    "code": "5485265655.EG",
+    "name": "PALANCA PS4 GENERICA CON DISEÑOS SPIDER-MAN 2 - MODERN WARFARE",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 32.9,
+    "price_efectivo": 32.9,
+    "price_tarjeta": 32.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 3,
+      "condado": 1,
+      "valle": 2
+    },
+    "photos": [
+      "fotos/5485265655.EG/1.jpg"
+    ],
+    "desc": "",
+    "top": true,
+    "vendido": true
+  },
+  {
     "code": "340998774.CDCF",
     "name": "CONSOLA SUP",
     "cat": "consolas",
@@ -158,7 +180,29 @@
       "fotos/340998774.CDCF/1.jpg"
     ],
     "desc": "",
-    "top": true,
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "711719039594.EG",
+    "name": "PALANCA PS4 GENERICA DE COLORES VARIADOS",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 27.9,
+    "price_efectivo": 27.9,
+    "price_tarjeta": 27.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 3,
+      "condado": 3,
+      "valle": 3
+    },
+    "photos": [
+      "fotos/711719039594.EG/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
     "vendido": true
   },
   {
@@ -175,6 +219,26 @@
       "scala": 6,
       "condado": 4,
       "valle": 5
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "TP5-0559.CGSF",
+    "name": "ESTUCHE SILICONA PALANCA PS5 DOBE TP5-0559",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 9.9,
+    "price_efectivo": 9.9,
+    "price_tarjeta": 9.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 2,
+      "condado": 1,
+      "valle": 1
     },
     "photos": [],
     "desc": "",
@@ -204,38 +268,18 @@
     "vendido": true
   },
   {
-    "code": "TP5-0559.CGSF",
-    "name": "ESTUCHE SILICONA PALANCA PS5 DOBE TP5-0559",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 9.9,
-    "price_efectivo": 9.9,
-    "price_tarjeta": 9.9,
+    "code": "711719554141.EG",
+    "name": "PALANCA PS5 CAMUFLADA-C",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 104.9,
+    "price_efectivo": 104.9,
+    "price_tarjeta": 109.91,
     "digital": false,
     "nuevo": false,
     "stock": {
-      "scala": 2,
-      "condado": 2,
-      "valle": 1
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "1080976.CGSF",
-    "name": "JUEGO PS5 FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 94.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
+      "scala": 0,
+      "condado": 0,
       "valle": 1
     },
     "photos": [],
@@ -426,6 +470,26 @@
     "vendido": true
   },
   {
+    "code": "TP5-3532D.EG",
+    "name": "DOBE BASE MULTIFUNCIONAL PARA PS5-PS5PRO-PS5SLIM",
+    "cat": "accesorios",
+    "cat_label": "Accesorios",
+    "price": 39.91,
+    "price_efectivo": 39.91,
+    "price_tarjeta": 39.91,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 0,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
     "code": "PLUMA8562.CNCF",
     "name": "KIT DE PLUMA HARRY POTTER + TINTA + 5 PUNTAS + SELLO",
     "cat": "accesorios",
@@ -446,41 +510,23 @@
     "vendido": true
   },
   {
-    "code": "3450989.CGSF",
-    "name": "JUEGO PS4 FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 94.9,
+    "code": "HS-P11191.EG",
+    "name": "PALANCA PS2 INALAMBRICA TRANSPARENTE",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 14.9,
+    "price_efectivo": 14.9,
+    "price_tarjeta": 14.9,
     "digital": false,
     "nuevo": false,
     "stock": {
       "scala": 2,
       "condado": 2,
-      "valle": 2
+      "valle": 3
     },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "7665896.CGSF",
-    "name": "JUEGO NINTENDO SWITCH FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 79.9,
-    "price_efectivo": 79.9,
-    "price_tarjeta": 84.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
-      "valle": 1
-    },
-    "photos": [],
+    "photos": [
+      "fotos/HS-P11191.EG/1.jpg"
+    ],
     "desc": "",
     "top": false,
     "vendido": true
@@ -526,6 +572,28 @@
     "vendido": true
   },
   {
+    "code": "HSPS3115.EG",
+    "name": "PALANCA PS3 GENERICA DE COLORES/ TRANSPARENTE",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 14.9,
+    "price_efectivo": 14.9,
+    "price_tarjeta": 14.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 3,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/HSPS3115.EG/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
     "code": "6531234.CGSF",
     "name": "JUEGO NINTENDO SWITCH POKEMON ZA",
     "cat": "juegos",
@@ -542,6 +610,28 @@
     },
     "photos": [
       "fotos/6531234.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
+    "code": "550504.EG",
+    "name": "PRO CONTROLLER NINTENDO SWITCH GENERICO VARIOS DISENOS",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 55.9,
+    "price_efectivo": 55.9,
+    "price_tarjeta": 55.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 3,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/550504.EG/1.jpg"
     ],
     "desc": "",
     "top": false,
@@ -708,26 +798,6 @@
     "vendido": true
   },
   {
-    "code": "LL-2669-G.EG",
-    "name": "LLAVERO DE ESFERAS MEDIANAS",
-    "cat": "accesorios",
-    "cat_label": "Accesorios",
-    "price": 5.0,
-    "price_efectivo": 5.0,
-    "price_tarjeta": 5.0,
-    "digital": false,
-    "nuevo": true,
-    "stock": {
-      "scala": 5,
-      "condado": 2,
-      "valle": 0
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
     "code": "1742103.CGSF",
     "name": "PRO CONTROL + BASE NINTENDO SWITCH 2 EDICION ZELDA 40 ANIVERSARIO",
     "cat": "palancas",
@@ -810,28 +880,6 @@
     "vendido": true
   },
   {
-    "code": "47875882010.CGSF",
-    "name": "JUEGO NINTENDO SWICTH CRASH BANDICOOT N SANE TRILOGY",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 54.9,
-    "price_efectivo": 54.9,
-    "price_tarjeta": 58.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 1
-    },
-    "photos": [
-      "fotos/47875882010.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
     "code": "45496596408.CGSF",
     "name": "JUEGO NINTENDO SWITCH LUIGI MANSION 3",
     "cat": "juegos",
@@ -854,6 +902,26 @@
     "vendido": true
   },
   {
+    "code": "45496592660.CGSF",
+    "name": "JUEGO NINTENDO DONKEY KONG COUNTRY TROPICAL-C",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 69.9,
+    "price_efectivo": 69.9,
+    "price_tarjeta": 73.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 0,
+      "condado": 1,
+      "valle": 1
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
     "code": "231443.CGSF",
     "name": "JUEGO NINTENDO SWITCH SUPER MARIO GALAXY 1 + 2",
     "cat": "juegos",
@@ -871,26 +939,6 @@
     "photos": [
       "fotos/231443.CGSF/1.jpg"
     ],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "2762028.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 FC 27",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 97.9,
-    "price_efectivo": 97.9,
-    "price_tarjeta": 103.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [],
     "desc": "",
     "top": false,
     "vendido": true
@@ -978,6 +1026,26 @@
     "vendido": true
   },
   {
+    "code": "8265893.EG",
+    "name": "PALANCA PS3 GENERICA CON DISEÑOS",
+    "cat": "palancas",
+    "cat_label": "Palancas",
+    "price": 16.9,
+    "price_efectivo": 16.9,
+    "price_tarjeta": 16.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 2,
+      "valle": 2
+    },
+    "photos": [],
+    "desc": "",
+    "top": false,
+    "vendido": true
+  },
+  {
     "code": "45496905774.CGSF",
     "name": "JUEGO NINTENDO SWITCH 2 THE LEGEND OF ZELDA BREATH OF THE WILD",
     "cat": "juegos",
@@ -1035,26 +1103,6 @@
       "scala": 2,
       "condado": 1,
       "valle": 1
-    },
-    "photos": [],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "950002.CGSF",
-    "name": "PALANCA PS5 DUALSENSE WOLVERINE EDICION",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 159.9,
-    "price_efectivo": 159.9,
-    "price_tarjeta": 169.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 2,
-      "valle": 0
     },
     "photos": [],
     "desc": "",
@@ -1182,28 +1230,6 @@
     },
     "photos": [
       "fotos/810060.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false,
-    "vendido": true
-  },
-  {
-    "code": "690639.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 YOSHI AND THE MYSTERIOUS BOOK",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 109.91,
-    "price_efectivo": 109.91,
-    "price_tarjeta": 112.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/690639.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false,
@@ -1456,27 +1482,6 @@
     "vendido": true
   },
   {
-    "code": "4902370552171.CGSF",
-    "name": "JUEGO NINTENDO SWITCH LUIGIS MANSION 2",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 69.9,
-    "price_efectivo": 69.9,
-    "price_tarjeta": 73.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 2,
-      "condado": 3,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/4902370552171.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
     "code": "7747641.CGSF",
     "name": "PALANCA PS5 DUALSENSE GRAN TURISMO EDICION",
     "cat": "palancas",
@@ -1552,48 +1557,6 @@
     },
     "photos": [
       "fotos/977765475.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "700989.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 RESIDENT EVIL REQUIEM",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 95.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 2,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/700989.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "121592.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 MARIO TENNIS FEVER",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 99.9,
-    "price_efectivo": 99.9,
-    "price_tarjeta": 105.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 1,
-      "valle": 1
-    },
-    "photos": [
-      "fotos/121592.CGSF/1.jpg"
     ],
     "desc": "",
     "top": false
@@ -1717,6 +1680,27 @@
     "top": false
   },
   {
+    "code": "690639.CGSF",
+    "name": "JUEGO NINTENDO SWITCH 2 YOSHI AND THE MYSTERIOUS BOOK",
+    "cat": "juegos",
+    "cat_label": "Juegos",
+    "price": 109.91,
+    "price_efectivo": 109.91,
+    "price_tarjeta": 112.9,
+    "digital": false,
+    "nuevo": false,
+    "stock": {
+      "scala": 1,
+      "condado": 1,
+      "valle": 0
+    },
+    "photos": [
+      "fotos/690639.CGSF/1.jpg"
+    ],
+    "desc": "",
+    "top": false
+  },
+  {
     "code": "690660.CGSF",
     "name": "JUEGO NINTENDO SWITCH RHYTHM HEAVEN GROOVE",
     "cat": "juegos",
@@ -1797,25 +1781,6 @@
     "top": false
   },
   {
-    "code": "2659584.CGSF",
-    "name": "CONSOLA PSP MEDIO USO",
-    "cat": "consolas",
-    "cat_label": "Consolas",
-    "price": 109.91,
-    "price_efectivo": 109.91,
-    "price_tarjeta": 119.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 0,
-      "valle": 1
-    },
-    "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
     "code": "1674925.CGSF",
     "name": "CONSOLA PS3 SLIM 320GB CON HACK MEDIO USO + PALANCA GENERICA + CABLE HDMI + CABLE DE PODER+ 5JUEGOS DIGITALES",
     "cat": "consolas",
@@ -1831,27 +1796,6 @@
       "valle": 1
     },
     "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "087532.CGSF",
-    "name": "CONSOLA PSP GO",
-    "cat": "consolas",
-    "cat_label": "Consolas",
-    "price": 119.9,
-    "price_efectivo": 119.9,
-    "price_tarjeta": 129.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/087532.CGSF/1.jpg"
-    ],
     "desc": "",
     "top": false
   },
@@ -1873,25 +1817,6 @@
     "photos": [
       "fotos/496283.CGSF/1.jpg"
     ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "39764270.CGSF",
-    "name": "CONSOLA PS5 DIGITAL EDICION WOLVERINE",
-    "cat": "consolas",
-    "cat_label": "Consolas",
-    "price": 1259.0,
-    "price_efectivo": 1259.0,
-    "price_tarjeta": 1329.0,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [],
     "desc": "",
     "top": false
   },
@@ -2071,25 +1996,6 @@
     "photos": [
       "fotos/NSX-005U.CGSF/1.jpg"
     ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "26552525.CGSF",
-    "name": "PRO CONTROL NINTENDO SWITCH CON CABLE MEDIO USO",
-    "cat": "palancas",
-    "cat_label": "Palancas",
-    "price": 29.9,
-    "price_efectivo": 29.9,
-    "price_tarjeta": 29.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 0,
-      "valle": 1
-    },
-    "photos": [],
     "desc": "",
     "top": false
   },
@@ -2622,48 +2528,6 @@
     "top": false
   },
   {
-    "code": "56094.CGSF",
-    "name": "JUEGO PS4 RESIDENT EVIL 4 REMAKE",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 52.9,
-    "price_efectivo": 52.9,
-    "price_tarjeta": 52.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/56094.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "45496904920.CNCF",
-    "name": "JUEGO NINTENDO SWITCH OF ZELDA ECHOES OF WISDOM",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 72.9,
-    "price_efectivo": 72.9,
-    "price_tarjeta": 76.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/45496904920.CNCF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
     "code": "711719597865.CGSF",
     "name": "JUEGO PS5 DEATH STRANDING 2 ON THE BEACH",
     "cat": "juegos",
@@ -2811,48 +2675,6 @@
     "top": false
   },
   {
-    "code": "20266450.CGSF",
-    "name": "JUEGO NINTENDO SWITCH OVERCOOKED ALL YOU CAN EAT",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 59.9,
-    "price_efectivo": 59.9,
-    "price_tarjeta": 63.91,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/20266450.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "309086.CGSF",
-    "name": "JUEGO PS5 CRIMSON DESERT",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 87.89,
-    "price_efectivo": 87.89,
-    "price_tarjeta": 93.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/309086.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
     "code": "09080907.CGSF",
     "name": "JUEGO PS4 ELITE DANGEROUS MEDIO USO",
     "cat": "juegos",
@@ -2952,69 +2774,6 @@
       "valle": 0
     },
     "photos": [],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "316861.CGSF",
-    "name": "JUEGO PS5 ASSASSIN'S CREED BLACK FLAG RESYNCED",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 89.9,
-    "price_efectivo": 89.9,
-    "price_tarjeta": 94.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 0,
-      "condado": 1,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/316861.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "950001.CGSF",
-    "name": "JUEGO PS5 SILENT HILL TOWNFALL",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 74.9,
-    "price_efectivo": 74.9,
-    "price_tarjeta": 79.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/950001.CGSF/1.jpg"
-    ],
-    "desc": "",
-    "top": false
-  },
-  {
-    "code": "950003.CGSF",
-    "name": "JUEGO NINTENDO SWITCH 2 FIRE EMBLEM FORTUNES WEAVE",
-    "cat": "juegos",
-    "cat_label": "Juegos",
-    "price": 114.9,
-    "price_efectivo": 114.9,
-    "price_tarjeta": 119.9,
-    "digital": false,
-    "nuevo": false,
-    "stock": {
-      "scala": 1,
-      "condado": 0,
-      "valle": 0
-    },
-    "photos": [
-      "fotos/950003.CGSF/1.jpg"
-    ],
     "desc": "",
     "top": false
   },
